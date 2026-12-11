@@ -1,0 +1,18 @@
+export const COLORES = {
+  primario: '#1a56db',
+  primarioOscuro: '#1e429f',
+  primarioClaro: '#e8effd',
+  secundario: '#f97316',
+  secundarioClaro: '#fff7ed',
+  fondo: '#f9fafb',
+  fondoTarjeta: '#ffffff',
+  texto: '#111827',
+  textoSecundario: '#6b7280',
+  borde: '#e5e7eb',
+  error: '#ef4444',
+  exito: '#22c55e',
+  advertencia: '#f59e0b',
+  estrellas: '#fbbf24',
+  blanco: '#ffffff',
+  negro: '#000000',
+};

@@ -1,25 +1,87 @@
 {
   "expo": {
-    "name": "directorioComercios",
-    "slug": "directorioComercios",
+    "name": "Directorio de Comercios",
+    "slug": "directorio-comercios",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "directoriocomercios",
+    "userInterfaceStyle": "automatic",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "ar.edu.uner.directoriocomercios"
     },
     "android": {
+      "package": "ar.edu.uner.directoriocomercios",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
       },
-      "predictiveBackGestureEnabled": false
+      "config": {
+        "googleMaps": {
+          "apiKey": "REEMPLAZAR_CLAVE_GOOGLE_MAPS"
+        }
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF"
+        }
+      ],
+      "expo-secure-store",
+      "expo-sqlite",
+      "expo-video",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Usamos tu ubicación para mostrar los comercios cerca tuyo y cómo llegar."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Usamos la cámara para escanear códigos QR de promociones y sacar fotos para tus reseñas."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Elegís fotos de tu galería para la ficha del comercio.",
+          "cameraPermission": "Sacás fotos para la ficha del comercio."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Usamos Face ID para confirmar que sos vos al volver a entrar."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#7A5C3E"
+        }
+      ],
+      [
+        "react-native-maps",
+        {
+          "androidGoogleMapsApiKey": "REEMPLAZAR_CLAVE_GOOGLE_MAPS"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "COMPLETAR_CON_eas_init"
+      },
+      "router": {}
     }
   }
 }
